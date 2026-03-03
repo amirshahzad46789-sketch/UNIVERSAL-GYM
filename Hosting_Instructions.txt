@@ -1,0 +1,22 @@
+IMPORTANT INSTRUCTIONS FOR UNIVERSAL FITNESS GYM WEBSITE
+
+1. WEBSITE FILES:
+   - index.html (Main Page)
+   - assets folder (Images & Icons)
+   Do NOT rename these files, or the website might break.
+
+2. HOW TO UPDATE THE LIVE WEBSITE:
+   If you make changes to index.html and want them to appear on your website:
+   - Open Folder: C:\Users\Amir\Desktop\UNIVERSAL FITNESS GYM
+   - Open Terminal/PowerShell in this folder.
+   - Run this command: npx surge
+   - Confirm your email and the domain: universal-gym-lahore.surge.sh
+
+3. WORD / REFERENCE FILES:
+   - You CAN keep Word files or notes in this folder.
+   - WARNING: If you upload the whole folder to the internet, your Word files will also be public. 
+   - Tip: Keep sensitive info (passwords) in a different folder outside this one.
+
+4. ADMIN ACCESS:
+   - Website Admin Page: Open the website and click "Admin"
+   - Admin Password: Mashal12
